@@ -42,4 +42,8 @@ Click the **Open in Colab** badge above and run the cells from top to bottom. Th
 
 The code was checked with TensorFlow 2.22 / Keras 3 (current Colab versions).
 
-Main libraries: TensorFlow/Keras, OpenCV, NumPy, scikit-learn, Matplotlib.
+Main libraries: TensorFlow/Keras, OpenCV, NumPy, scikit-learn, Matplotlib. To run outside Colab: `pip install -r requirements.txt`.
+
+## License
+
+[MIT](LICENSE)
