@@ -1,0 +1,6 @@
+# Colab already has these installed. For local use:
+tensorflow>=2.16
+opencv-python-headless>=4.8
+numpy
+scikit-learn
+matplotlib
