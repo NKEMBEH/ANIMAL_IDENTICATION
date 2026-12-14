@@ -38,6 +38,8 @@ The notebook was written for **Google Colab** and reads data from Google Drive:
 - `/content/drive/MyDrive/name_of_the_ animals.txt` – one animal name per line
 - `/content/drive/MyDrive/test_animals/` – new images to predict
 
-Click the **Open in Colab** badge above, mount your Drive, and change these paths to where your data is.
+Click the **Open in Colab** badge above and run the cells from top to bottom. The first cell connects your Google Drive. Change the paths above if your data is somewhere else.
+
+The code was checked with TensorFlow 2.22 / Keras 3 (current Colab versions).
 
 Main libraries: TensorFlow/Keras, OpenCV, NumPy, scikit-learn, Matplotlib.
